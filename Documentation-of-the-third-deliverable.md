@@ -23,4 +23,3 @@ Empathy Accents: Beneath the circuit head, a hand reaches out in a gesture of su
 "Conversaciones que curan, momentos que importan: EmpathEase."
 
 # 4. Video
-[Video](https://drive.google.com/file/d/1KPxBGg71Rt5_xvjmMRffQ4fPgp8GVHx1/view?usp=sharing)
