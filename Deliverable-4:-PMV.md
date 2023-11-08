@@ -1,4 +1,3 @@
-### Table of Contents
 
 - 1.0 [Project Requirements](#project-requirements)
 - 2.0 [Poster](#poster)
