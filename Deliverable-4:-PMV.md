@@ -41,6 +41,8 @@
 
 
 # **Poster**
+![image](https://github.com/osozzz/EmpathEase/assets/98705403/d1edea48-e270-4717-b6e4-f643f5b89bdb)
+
 # **System Design**
 ## **Logic View**
 ## **Data Model**
