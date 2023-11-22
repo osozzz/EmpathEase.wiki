@@ -1,77 +1,130 @@
 # Weekly Meetings 
-Here we will be reporting the progress of the weekly meetings showing the most relevant changes of the project, our problems and other information.
+Here I will be reporting the progress of the weekly meetings showing the most relevant changes of the project, our problems and other information.
 
-# Content Table
-> 
-* ### Weekly 1
-* ### Weekly 2
-* ### Weekly 3
-* ### Weekly 4
-* ### Weekly 5
-* ### Weekly 6
-* ### Weekly 7
-* ### Weekly 8
-* ### Weekly 9
-* ### Weekly 10
-* ### Weekly 11
-* ### Weekly 12
 
-# Weekly 1
-## Period of time
-The first week was covered from July 24th to July 28th, we meet on wednesday, July 26th.
-## What Did You Do Last Week?
+# Weeks 1-2: Project Definition and Planning
 
-# Weekly 2
-## Period of time
-The second week was covered from July 31st to August 4th, we meet on wednesday, August 2nd.
-## What Did You Do Last Week?
+## Weekly 1
 
-# Weekly 3
-## Period of time
-The third week was covered from August 7th to August 11th, we meet on wednesday, August 9th.
-## What Did You Do Last Week?
+### Part 1: What Was Done
+- Definition of project goals and scope.
+- Research on AI-compatible tools and libraries for Django.
+- Creation of a Git repository for the project.
 
-# Weekly 4
-## Period of time
-The fourth week was covered from August 14th to August 18th, we meet on wednesday, August 16th.
-## What Did You Do Last Week?
+### Part 2: Issues and Solutions
+- No significant issues in this phase.
 
-# Weekly 5
-## Period of time
-The fourth week was covered from August 21th to August 25th, we meet on wednesday, August 23th.
-## What Did You Do Last Week?
+## Weekly 2
 
-# Weekly 6
-## Period of time
-The fourth week was covered from August 28th to september 1st, we meet on wednesday, August 30th.
-## What Did You Do Last Week?
+### Part 1: What Was Done
+- Design of the chatbot architecture.
+- Development of the data model.
+- Creation of user stories and use cases.
+- Detailed sprint planning.
 
-# Weekly 7
-## Period of time
-The fourth week was covered from September 4th to September 8th, we meet on wednesday, September 6th.
-## What Did You Do Last Week?
+### Part 2: Issues and Solutions
+- Difficulties in clearly defining some use cases.
+  - Solution: Additional meetings were conducted with the team to clarify and refine use cases. A tracking tool was implemented to maintain a clear record of requirements.
 
-# Weekly 8
-## Period of time
-The fourth week was covered from September 11th to September 15th, we meet on wednesday, September 13th.
-## What Did You Do Last Week?
+# Weeks 3-6: Basic Django Configuration and Initial Development
 
-# Weekly 9
-## Period of time
-The fourth week was covered from September 18th to September 22th, we meet on wednesday, September 20th.
-## What Did You Do Last Week?
+## Weekly 3
 
-# Weekly 10
-## Period of time
-The fourth week was covered from September 25th to September 29th, we meet on wednesday, September 27th.
-## What Did You Do Last Week?
+### Part 1: What Was Done
+- Installation of Django and initial configuration.
+- Configuration of the database.
+- Creation of initial models.
 
-# Weekly 11
-## Period of time
-The fourth week was covered from October 2nd to October 6th, we meet on wednesday, October 4th.
-## What Did You Do Last Week?
+### Part 2: Issues and Solutions
+- No significant issues in this phase.
 
-# Weekly 12
-## Period of time
-The fourth week was covered from October 9th to October 13th, we meet on wednesday, October 11th.
-## What Did You Do Last Week?
+## Weekly 4
+
+### Part 1: What Was Done
+- Integration of the selected AI library.
+- Development of the natural language processing (NLP) model.
+- Implementation of basic chat functions.
+
+### Part 2: Issues and Solutions
+- Compatibility issues between the Django version and the AI library.
+  - Solution: The AI library was updated, and the code was adjusted to be compatible with the latest version of Django.
+- Challenges in implementing roles and permissions.
+  - Solution: Django documentation was reviewed, and training sessions were conducted for the team on Django's authorization system.
+
+## Weekly 5
+
+### Part 1: What Was Done
+- Implementation of an authentication system.
+- Authorization setup for users.
+- Development of roles and permissions.
+
+### Part 2: Issues and Solutions
+- No significant issues in this phase.
+
+## Weekly 6
+
+### Part 1: What Was Done
+- Creation of user interfaces to interact with the chatbot.
+- Implementation of the Django admin interface.
+
+### Part 2: Issues and Solutions
+- No significant issues in this phase.
+
+# Weeks 7-12: Advanced Development and Enhancements
+
+## Weekly 7
+
+### Part 1: What Was Done
+- Addition of features like multimedia, links, etc.
+- Development of special chatbot commands.
+
+### Part 2: Issues and Solutions
+- No significant issues in this phase.
+
+## Weekly 8
+
+### Part 1: What Was Done
+- Integration of search capabilities into the chatbot.
+- Development of recommendation algorithms if applicable.
+
+### Part 2: Issues and Solutions
+- Delays in integration testing due to the complexity of the natural language processing model.
+  - Solution: Additional resources were allocated to expedite testing. More specific unit tests were implemented to streamline the process.
+
+## Weekly 9
+
+### Part 1: What Was Done
+- Creation of tests to ensure chatbot stability.
+- Conducted integration tests with AI.
+
+### Part 2: Issues and Solutions
+- No significant issues in this phase.
+
+## Weekly 10
+
+### Part 1: What Was Done
+- Optimization of the user interface.
+- Implementation of feedback and continuous improvement functions.
+
+### Part 2: Issues and Solutions
+- No significant issues in this phase.
+
+# Week 11
+
+## Part 1: What Was Done
+- Optimization of the user interface.
+- Implementation of feedback and continuous improvement functions.
+
+## Part 2: Issues and Solutions
+- Multilingual integration was not carried out as originally planned.
+  - Solution: After evaluating the scope and priorities, the decision was made to postpone the multilingual integration for future iterations of the project. The plan was adjusted, and tasks were reorganized to maintain focus on critical functionalities.
+
+
+## Weekly 12
+
+### Part 1: What Was Done
+- Creation of comprehensive project documentation.
+- Preparation of the production environment.
+
+### Part 2: Issues and Solutions
+- No significant issues in this phase.
