@@ -31,15 +31,15 @@
 | FR11    |A page where their can find examples of people and daily quotes or motivational speeches.|  No   |
 | FR12    |The user could allow a notification system that reminds them to share their feelings to improve the chances of progressing.|  No   |
 # **Poster**
-![image](https://github.com/osozzz/EmpathEase/assets/98705403/21781c14-a42c-4c43-9313-02bb3c363259)
+![image](https://github.com/osozzz/EmpathEase/assets/98705403/ded11ff4-35fe-4dcc-88bd-5799b616b2a7)
 
 # **System Design**
 ## **Logic View**
 ## **Data Model**
 ## **Implementation View**
-![image](https://github.com/osozzz/EmpathEase/assets/98705403/665fb863-c41f-43aa-9056-72f39695be27)
+![image](https://github.com/osozzz/EmpathEase/assets/98705403/880e05eb-88cd-49c3-90f4-12cf57894d8a)
 ## **Deployment View**
-![image](https://github.com/osozzz/EmpathEase/assets/98705403/6ad3e20f-c431-4426-9b22-6521696193ea)
+![image](https://github.com/osozzz/EmpathEase/assets/98705403/1031ff07-3f7b-469d-8b27-6215e99cd53e)
 # **Usability Analysis**
 | Comment/Observation | Possible Improvement Action | Implementation of Improvements (Yes/No) |
 | -------------------- | --------------------------- | ---------------------------------------- |
