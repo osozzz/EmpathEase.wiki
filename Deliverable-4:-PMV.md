@@ -41,13 +41,14 @@
 ## **Deployment View**
 ![image](https://github.com/osozzz/EmpathEase/assets/98705403/6ad3e20f-c431-4426-9b22-6521696193ea)
 # **Usability Analysis**
-| Comentario / Observación | Posible acción de mejora | Implementación de mejoras (Sí/No) |
-| ------------------------ | ----------------------- | ------------------------ |
-|                         |                         |                          |
-|                         |                         |                          |
-|                         |                         |                          |
-|                         |                         |                          |
-|                         |                         |                          |
+| Comment/Observation | Possible Improvement Action | Implementation of Improvements (Yes/No) |
+| -------------------- | --------------------------- | ---------------------------------------- |
+| Users find it difficult to locate customization options for the ChatBot interface. | Improve the visibility of customization functions. | No |
+| Users report wanting faster response times during interactions with the ChatBot. | Optimize AI-driven algorithms to improve response times and overall performance. | Yes |
+| Some report issues when trying to report errors or provide feedback. | Simplify the error reporting process and provide a clear form. | No |
+| Some users would like a dark mode option for the application. | Add a dark mode to enhance the visual experience in low-light environments. | Yes |
+| Users suggest a "Disconnect" button for quicker logout. | Add a "Disconnect" button on the main screen for easy logout. | Yes |
+| Users find it challenging to search through their conversation history. | Implement a search feature within the chat history for easy retrieval of past conversations. | Yes |
 
 # **Future Work**
 Considering that EmpathEase is in the development process, various additional features could be considered to enhance and enrich the user experience in future versions:
