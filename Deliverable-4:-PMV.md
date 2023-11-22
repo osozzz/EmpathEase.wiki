@@ -48,6 +48,8 @@
 ## **Data Model**
 ## **Implementation View**
 ## **Deployment View**
+![image](https://github.com/osozzz/EmpathEase/assets/98705403/db4ce856-0ad0-4bdb-85b0-28757eb9a719)
+
 # **Usability Analysis**
 | Comentario / Observación | Posible acción de mejora | Implementación de mejoras (Sí/No) |
 | ------------------------ | ----------------------- | ------------------------ |
