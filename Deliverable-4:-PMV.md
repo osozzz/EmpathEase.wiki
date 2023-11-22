@@ -47,6 +47,7 @@
 ## **Logic View**
 ## **Data Model**
 ## **Implementation View**
+![image](https://github.com/osozzz/EmpathEase/assets/98705403/665fb863-c41f-43aa-9056-72f39695be27)
 ## **Deployment View**
 ![image](https://github.com/osozzz/EmpathEase/assets/98705403/db4ce856-0ad0-4bdb-85b0-28757eb9a719)
 
@@ -60,6 +61,31 @@
 |                         |                         |                          |
 
 # **Future Work**
+# Considerando el Desarrollo de EmpathEase
+
+Considerando que EmpathEase está en proceso de desarrollo, hay diversas funcionalidades adicionales que podrían ser consideradas para mejorar y enriquecer la experiencia del usuario en futuras versiones:
+
+1. **Gamificación del Bienestar:**
+   Integrar elementos de gamificación para hacer que el proceso de expresión emocional y mejora personal sea más interactivo y motivador. Pueden incluir recompensas, logros y desafíos que fomenten la participación continua.
+
+2. **Mayor Personalización de Rutinas:**
+   Permitir a los usuarios ajustar aún más las sugerencias de rutinas diarias o semanales según sus preferencias individuales y necesidades emocionales específicas.
+
+3. **Interacción Multimedia:**
+   Incorporar opciones de interacción multimedia, como la capacidad de enviar imágenes, grabaciones de voz o incluso emojis personalizados, para enriquecer la expresión emocional y la conexión con el ChatBot.
+
+4. **Tecnologías Inmersivas:**
+   Explorar integraciones con tecnologías emergentes, como realidad virtual o aumentada, para ofrecer experiencias más inmersivas y envolventes durante las interacciones con el ChatBot.
+
+5. **Análisis Avanzado de Datos:**
+   Implementar funciones de análisis de datos para proporcionar a los usuarios información detallada sobre su progreso emocional a lo largo del tiempo, identificando patrones y áreas de mejora.
+
+6. **Conectividad Social Selectiva:**
+   Ofrecer opciones para que los usuarios compartan selectivamente sus experiencias o logros emocionales con amigos cercanos o grupos de apoyo, fomentando así la conexión social de manera controlada.
+
+7. **Asistencia Basada en Inteligencia Emocional:**
+   Desarrollar capacidades más avanzadas de inteligencia emocional en el ChatBot para ofrecer respuestas aún más empáticas y personalizadas, mejorando la calidad del apoyo emocional brindado.
+
 # **Repository**
 # **Video**
 # **Project Management**
