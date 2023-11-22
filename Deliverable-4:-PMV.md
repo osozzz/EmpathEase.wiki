@@ -16,20 +16,20 @@
 
 
 # **Project Requirements**
-| Requisito identificador | Requisito | Desarrollado (Sí/No) |
+| F. Requirement Identifier | Requirement | Developed (Yes/No) |
 | ------------ | ------------ | ------------ |
-| FR01    |If the user wants to personalize the aspect of the ChatBot, the system should allow to do it.|     |
-| FR02    |Depending the way the user types, the ChatBot should respond accordingly the emotion you have.|     |
-| FR03    |The communication between the ChatBot and the user shall be encrypted to ensure safety and privacy be completely safe, avoiding sharing with third parties.|     |
-| FR04    |The information between the user and the Chatbot shall be AI-Powered and filtered be completely safe, be constant, no long response time.|     |
-| FR05    |If the user wants to change the language of the ChatBot, the system should allow to do it.|     |
-| FR06    |If the user wants to get help on how to use the ChatBot, the system should provide help information.|     |
-| FR07    |If the user wants to report a bug or give feedback on the ChatBot, the system should provide a way to do it.|     |
-| FR08    |A login system and a Account Management where the user can find thing like if they want to delete their account on the ChatBot.|     |
-| FR09    |The ChatBot would also suggest diary or weekly routines depending of the kind of problem the user has.|     |
-| FR10    |A journal that lets the user see their previous entries to help them analyze their improvement.|     |
-| FR11    |A page where their can find examples of people and daily quotes or motivational speeches.|     |
-| FR12    |The user could allow a notification system that reminds them to share their feelings to improve the chances of progressing.|     |
+| FR01    |If the user wants to personalize the aspect of the ChatBot, the system should allow to do it.|  Yes  |
+| FR02    |Depending the way the user types, the ChatBot should respond accordingly the emotion you have.|  Yes  |
+| FR03    |The communication between the ChatBot and the user shall be encrypted to ensure safety and privacy be completely safe, avoiding sharing with third parties.|  Yes  |
+| FR04    |The information between the user and the Chatbot shall be AI-Powered and filtered be completely safe, be constant, no long response time.| Yes    |
+| FR05    |If the user wants to change the language of the ChatBot, the system should allow to do it.|  No   |
+| FR06    |If the user wants to get help on how to use the ChatBot, the system should provide help information.|   No  |
+| FR07    |If the user wants to report a bug or give feedback on the ChatBot, the system should provide a way to do it.|  Yes   |
+| FR08    |A login system and a Account Management where the user can find thing like if they want to delete their account on the ChatBot.|  Yes   |
+| FR09    |The ChatBot would also suggest diary or weekly routines depending of the kind of problem the user has.|  No   |
+| FR10    |A journal that lets the user see their previous entries to help them analyze their improvement.|  Yes   |
+| FR11    |A page where their can find examples of people and daily quotes or motivational speeches.|  No   |
+| FR12    |The user could allow a notification system that reminds them to share their feelings to improve the chances of progressing.|  No   |
 # **Poster**
 ![image](https://github.com/osozzz/EmpathEase/assets/98705403/21781c14-a42c-4c43-9313-02bb3c363259)
 
@@ -75,6 +75,7 @@ Considering that EmpathEase is in the development process, various additional fe
    Develop more advanced emotional intelligence capabilities in the ChatBot to deliver even more empathetic and personalized responses, enhancing the quality of emotional support provided.
 
 # **Repository**
+https://github.com/osozzz/EmpathEase#readme
 # **Video**
 # **Project Management**
 ## **Retrospective**
