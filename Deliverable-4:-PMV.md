@@ -18,28 +18,18 @@
 # **Project Requirements**
 | Requisito identificador | Requisito | Desarrollado (Sí/No) |
 | ------------ | ------------ | ------------ |
-| FR01    |The system must provide the ability for non-registered users to create a new account.|     |
-| FR02    |The system must allow users with existing accounts to log in.|     |
-| FR03    |The system must provide logged-in users the capability to edit their personal information.|     |
-| FR04    |The system must offer an interface where users can specify details such as needs, medical restrictions, and dietary restrictions.|     |
-| FR05    |The system should maintain a booking history displaying past activities and the corresponding service durations.|     |
-| FR06    |The system must analyze user login data and preferences to generate suitable caregiver recommendations.|     |
-| FR07    |The system must send booking confirmations to users upon successful appointment scheduling.|     |
-| FR08    |The system may provide caregiver recommendations based on user preferences and needs.|     |
-| FR09    |The system may offer virtual companionship services.|     |
-| FR10    |The system should enable users to rate and review caregivers after each session.|     |
-| FR11    |The system must send notifications to users regarding upcoming appointments, session reminders, and changes to their bookings.|     |
-| FR12    |The system must allow users to book sessions considering their individual needs and schedules.|     |
-| FR13    |The system must facilitate easy communication between users and caregivers through in-app messaging or chat.|     |
-| FR14    |The system should allow users to cancel or reschedule appointments within a specified timeframe.|     |
-| FR15    |The system must have a feedback mechanism to gather user input on their experience and suggestions for improvements.|     |
-| FR16    |The system must allow caregivers to update their availability and accept or decline session requests.|     |
-| FR17    |The system should enable both administrator and users to securely log into their accounts with appropriate authentication.|     |
-| FR18    |The system must ensure the privacy and security of user data, including personal and payment information.|     |
-| FR19    |The system must allow users to search and filter caregivers based on criteria like availability, expertise, and user ratings.|     |
-| FR20    |The system should allow caregivers to update their skills and certifications to keep their profiles accurate and up-to-date.|     |
-
-
+| FR01    |If the user wants to personalize the aspect of the ChatBot, the system should allow to do it.|     |
+| FR02    |Depending the way the user types, the ChatBot should respond accordingly the emotion you have.|     |
+| FR03    |The communication between the ChatBot and the user shall be encrypted to ensure safety and privacy be completely safe, avoiding sharing with third parties.|     |
+| FR04    |The information between the user and the Chatbot shall be AI-Powered and filtered be completely safe, be constant, no long response time.|     |
+| FR05    |If the user wants to change the language of the ChatBot, the system should allow to do it.|     |
+| FR06    |If the user wants to get help on how to use the ChatBot, the system should provide help information.|     |
+| FR07    |If the user wants to report a bug or give feedback on the ChatBot, the system should provide a way to do it.|     |
+| FR08    |A login system and a Account Management where the user can find thing like if they want to delete their account on the ChatBot.|     |
+| FR09    |The ChatBot would also suggest diary or weekly routines depending of the kind of problem the user has.|     |
+| FR10    |A journal that lets the user see their previous entries to help them analyze their improvement.|     |
+| FR11    |A page where their can find examples of people and daily quotes or motivational speeches.|     |
+| FR12    |The user could allow a notification system that reminds them to share their feelings to improve the chances of progressing.|     |
 # **Poster**
 ![image](https://github.com/osozzz/EmpathEase/assets/98705403/21781c14-a42c-4c43-9313-02bb3c363259)
 
