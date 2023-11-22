@@ -35,6 +35,7 @@
 
 # **System Design**
 ## **Logic View**
+![LogicViewEmpathEase](https://github.com/osozzz/EmpathEase/assets/98705403/e1818681-320a-4b28-9efd-bc53423bc795)
 ## **Data Model**
 ## **Implementation View**
 ![image](https://github.com/osozzz/EmpathEase/assets/98705403/880e05eb-88cd-49c3-90f4-12cf57894d8a)
