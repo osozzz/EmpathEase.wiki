@@ -41,7 +41,7 @@
 
 
 # **Poster**
-![image](https://github.com/osozzz/EmpathEase/assets/98705403/d1edea48-e270-4717-b6e4-f643f5b89bdb)
+![image](https://github.com/osozzz/EmpathEase/assets/98705403/21781c14-a42c-4c43-9313-02bb3c363259)
 
 # **System Design**
 ## **Logic View**
