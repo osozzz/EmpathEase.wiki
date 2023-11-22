@@ -49,8 +49,7 @@
 ## **Implementation View**
 ![image](https://github.com/osozzz/EmpathEase/assets/98705403/665fb863-c41f-43aa-9056-72f39695be27)
 ## **Deployment View**
-![image](https://github.com/osozzz/EmpathEase/assets/98705403/db4ce856-0ad0-4bdb-85b0-28757eb9a719)
-
+![image](https://github.com/osozzz/EmpathEase/assets/98705403/6ad3e20f-c431-4426-9b22-6521696193ea)
 # **Usability Analysis**
 | Comentario / Observación | Posible acción de mejora | Implementación de mejoras (Sí/No) |
 | ------------------------ | ----------------------- | ------------------------ |
@@ -61,32 +60,57 @@
 |                         |                         |                          |
 
 # **Future Work**
-# Considerando el Desarrollo de EmpathEase
+Considering that EmpathEase is in the development process, various additional features could be considered to enhance and enrich the user experience in future versions:
 
-Considerando que EmpathEase está en proceso de desarrollo, hay diversas funcionalidades adicionales que podrían ser consideradas para mejorar y enriquecer la experiencia del usuario en futuras versiones:
+1. **Wellness Gamification:**
+   Integrate gamification elements to make the process of emotional expression and personal improvement more interactive and motivating. This could include rewards, achievements, and challenges to encourage ongoing participation.
 
-1. **Gamificación del Bienestar:**
-   Integrar elementos de gamificación para hacer que el proceso de expresión emocional y mejora personal sea más interactivo y motivador. Pueden incluir recompensas, logros y desafíos que fomenten la participación continua.
+2. **Enhanced Routine Customization:**
+   Allow users to further adjust daily or weekly routine suggestions based on their individual preferences and specific emotional needs.
 
-2. **Mayor Personalización de Rutinas:**
-   Permitir a los usuarios ajustar aún más las sugerencias de rutinas diarias o semanales según sus preferencias individuales y necesidades emocionales específicas.
+3. **Multimedia Interaction:**
+   Incorporate multimedia interaction options, such as the ability to send images, voice recordings, or even customized emojis, to enhance emotional expression and connection with the ChatBot.
 
-3. **Interacción Multimedia:**
-   Incorporar opciones de interacción multimedia, como la capacidad de enviar imágenes, grabaciones de voz o incluso emojis personalizados, para enriquecer la expresión emocional y la conexión con el ChatBot.
+4. **Immersive Technologies:**
+   Explore integrations with emerging technologies like virtual or augmented reality to offer more immersive and engaging experiences during interactions with the ChatBot.
 
-4. **Tecnologías Inmersivas:**
-   Explorar integraciones con tecnologías emergentes, como realidad virtual o aumentada, para ofrecer experiencias más inmersivas y envolventes durante las interacciones con el ChatBot.
+5. **Advanced Data Analytics:**
+   Implement data analytics features to provide users with detailed information about their emotional progress over time, identifying patterns and areas for improvement.
 
-5. **Análisis Avanzado de Datos:**
-   Implementar funciones de análisis de datos para proporcionar a los usuarios información detallada sobre su progreso emocional a lo largo del tiempo, identificando patrones y áreas de mejora.
+6. **Selective Social Connectivity:**
+   Offer options for users to selectively share their emotional experiences or achievements with close friends or support groups, fostering controlled social connection.
 
-6. **Conectividad Social Selectiva:**
-   Ofrecer opciones para que los usuarios compartan selectivamente sus experiencias o logros emocionales con amigos cercanos o grupos de apoyo, fomentando así la conexión social de manera controlada.
-
-7. **Asistencia Basada en Inteligencia Emocional:**
-   Desarrollar capacidades más avanzadas de inteligencia emocional en el ChatBot para ofrecer respuestas aún más empáticas y personalizadas, mejorando la calidad del apoyo emocional brindado.
+7. **Emotionally Intelligent Assistance:**
+   Develop more advanced emotional intelligence capabilities in the ChatBot to deliver even more empathetic and personalized responses, enhancing the quality of emotional support provided.
 
 # **Repository**
 # **Video**
 # **Project Management**
 ## **Retrospective**
+After reviewing my individual Sprint, I reflect on practices to maintain, improve, and discontinue:
+
+## What Should I Keep Doing? (Best Practices)
+
+1. **Detailed Planning:** Maintain detailed task planning for more efficient execution and effective progress tracking.
+
+2. **Time Logging:** Continue logging time spent on each task to better assess effectiveness and adjust future estimates.
+
+3. **Regular Reviews:** Keep conducting regular reviews to ensure individual goals align with long-term objectives.
+
+## What Should I Start Doing? (Process Improvements)
+
+1. **Implement Strategic Breaks:** Begin incorporating strategic breaks to maintain productivity and mental health during extended work periods.
+
+2. **Set Clear Daily Goals:** Define more specific daily goals for increased clarity and focus on daily tasks.
+
+3. **Continuous Learning:** Commit to dedicating regular time to continuous learning to enhance skills and stay up-to-date.
+
+## What Should I Stop Doing? (Process Issues and Bottlenecks)
+
+1. **Postponing Breaks:** Stop postponing breaks. Acknowledge the importance of rest to maintain productivity and health.
+
+2. **Lack of Personal Documentation:** Cease neglecting personal documentation. Keep documentation updated for future reference and improved efficiency.
+
+3. **Avoid Excessive Perfectionism:** Stop striving for perfection in every task. Focus on achieving a balance between quality and efficiency.
+
+These reflections and personal adjustments will help me maintain more effective and goal-oriented management during the upcoming Sprints.
